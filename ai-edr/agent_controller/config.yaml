@@ -30,7 +30,7 @@ triage:
   trust_signed_microsoft_system_binaries: true
   trusted_path_substrings:
   - /node_modules/@anthropic-ai/claude-code
-  - /projects/Loki-Hearing/
+  - /projects/Loki-Healing/
   - /.config/nvm/
   - /.cache/tauri/
   - /tmp/appimage_extracted_
